@@ -1,0 +1,1 @@
+[[GUIDE] Raspberry Pi 3 with WD PiDrive 1TB - UASF BIP148 Bitcoin Full Node](https://bitcointalk.org/index.php?topic=1961479)
