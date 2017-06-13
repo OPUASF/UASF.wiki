@@ -1,0 +1,1 @@
+[Ok, I'm finally annoyed enough to do this. Can someone link me an explanation of how to set up a UASF node on linux?](https://www.reddit.com/r/Bitcoin/comments/64cl8j/ok_im_finally_annoyed_enough_to_do_this_can/?st=j3ex87j9&sh=4690e6b0)
